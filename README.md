@@ -110,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0174-dungeon-game](https://github.com/Atchayavasikaran/Leetcode/tree/master/0174-dungeon-game) |
+## Database
+|  |
+| ------- |
+| [0178-rank-scores](https://github.com/Atchayavasikaran/Leetcode/tree/master/0178-rank-scores) |
 <!---LeetCode Topics End-->
