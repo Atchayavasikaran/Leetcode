@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Atchayavasikaran/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0233-number-of-digit-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0233-number-of-digit-one) |
 | [0435-non-overlapping-intervals](https://github.com/Atchayavasikaran/Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0458-poor-pigs](https://github.com/Atchayavasikaran/Leetcode/tree/master/0458-poor-pigs) |
 ## Tree
 |  |
 | ------- |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/Atchayavasikaran/Leetcode/tree/master/0149-max-points-on-a-line) |
 | [0224-basic-calculator](https://github.com/Atchayavasikaran/Leetcode/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0233-number-of-digit-one) |
+| [0458-poor-pigs](https://github.com/Atchayavasikaran/Leetcode/tree/master/0458-poor-pigs) |
 ## Geometry
 |  |
 | ------- |
@@ -219,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0457-circular-array-loop](https://github.com/Atchayavasikaran/Leetcode/tree/master/0457-circular-array-loop) |
+## Combinatorics
+|  |
+| ------- |
+| [0458-poor-pigs](https://github.com/Atchayavasikaran/Leetcode/tree/master/0458-poor-pigs) |
 <!---LeetCode Topics End-->
