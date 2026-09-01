@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0140-word-break-ii) |
 | [0224-basic-calculator](https://github.com/Atchayavasikaran/Leetcode/tree/master/0224-basic-calculator) |
 | [0301-remove-invalid-parentheses](https://github.com/Atchayavasikaran/Leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [0433-minimum-genetic-mutation](https://github.com/Atchayavasikaran/Leetcode/tree/master/0433-minimum-genetic-mutation) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Atchayavasikaran/Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 ## Enumeration
 |  |
@@ -74,16 +75,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0127-word-ladder](https://github.com/Atchayavasikaran/Leetcode/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/Atchayavasikaran/Leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [0433-minimum-genetic-mutation](https://github.com/Atchayavasikaran/Leetcode/tree/master/0433-minimum-genetic-mutation) |
 ## Hash Table
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Atchayavasikaran/Leetcode/tree/master/0127-word-ladder) |
 | [0140-word-break-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Atchayavasikaran/Leetcode/tree/master/0149-max-points-on-a-line) |
+| [0433-minimum-genetic-mutation](https://github.com/Atchayavasikaran/Leetcode/tree/master/0433-minimum-genetic-mutation) |
 ## Bidirectional Search
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Atchayavasikaran/Leetcode/tree/master/0127-word-ladder) |
+| [0433-minimum-genetic-mutation](https://github.com/Atchayavasikaran/Leetcode/tree/master/0433-minimum-genetic-mutation) |
 ## Trie
 |  |
 | ------- |
