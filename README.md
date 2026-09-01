@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0460-lfu-cache](https://github.com/Atchayavasikaran/Leetcode/tree/master/0460-lfu-cache) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Atchayavasikaran/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Backtracking
 |  |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Atchayavasikaran/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0454-4sum-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0454-4sum-ii) |
 | [0457-circular-array-loop](https://github.com/Atchayavasikaran/Leetcode/tree/master/0457-circular-array-loop) |
+| [0460-lfu-cache](https://github.com/Atchayavasikaran/Leetcode/tree/master/0460-lfu-cache) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -225,4 +227,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0458-poor-pigs](https://github.com/Atchayavasikaran/Leetcode/tree/master/0458-poor-pigs) |
+## Design
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/Atchayavasikaran/Leetcode/tree/master/0460-lfu-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/Atchayavasikaran/Leetcode/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
