@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Atchayavasikaran/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0436-find-right-interval](https://github.com/Atchayavasikaran/Leetcode/tree/master/0436-find-right-interval) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0454-4sum-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0454-4sum-ii) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 ## Greedy
 |  |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Atchayavasikaran/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Atchayavasikaran/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0454-4sum-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0454-4sum-ii) |
 ## Bidirectional Search
 |  |
 | ------- |
