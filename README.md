@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0140-word-break-ii) |
 | [0174-dungeon-game](https://github.com/Atchayavasikaran/Leetcode/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Atchayavasikaran/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0233-number-of-digit-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0233-number-of-digit-one) |
 ## Tree
 |  |
 | ------- |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Atchayavasikaran/Leetcode/tree/master/0149-max-points-on-a-line) |
 | [0224-basic-calculator](https://github.com/Atchayavasikaran/Leetcode/tree/master/0224-basic-calculator) |
+| [0233-number-of-digit-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0233-number-of-digit-one) |
 ## Geometry
 |  |
 | ------- |
@@ -157,4 +159,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/Atchayavasikaran/Leetcode/tree/master/0224-basic-calculator) |
+| [0233-number-of-digit-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0233-number-of-digit-one) |
 <!---LeetCode Topics End-->
