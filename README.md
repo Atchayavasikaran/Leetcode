@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Atchayavasikaran/Leetcode/tree/master/0078-subsets) |
 | [0140-word-break-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Atchayavasikaran/Leetcode/tree/master/0149-max-points-on-a-line) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Atchayavasikaran/Leetcode/tree/master/0078-subsets) |
 | [0140-word-break-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0140-word-break-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Atchayavasikaran/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 ## Breadth-First Search
@@ -261,4 +263,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3903-smallest-stable-index-i](https://github.com/Atchayavasikaran/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/3904-smallest-stable-index-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Atchayavasikaran/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
