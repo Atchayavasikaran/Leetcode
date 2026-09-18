@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0467-unique-substrings-in-wraparound-string](https://github.com/Atchayavasikaran/Leetcode/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0468-validate-ip-address](https://github.com/Atchayavasikaran/Leetcode/tree/master/0468-validate-ip-address) |
 | [0472-concatenated-words](https://github.com/Atchayavasikaran/Leetcode/tree/master/0472-concatenated-words) |
+| [0516-longest-palindromic-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1143-longest-common-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Atchayavasikaran/Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0466-count-the-repetitions](https://github.com/Atchayavasikaran/Leetcode/tree/master/0466-count-the-repetitions) |
 | [0467-unique-substrings-in-wraparound-string](https://github.com/Atchayavasikaran/Leetcode/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/Atchayavasikaran/Leetcode/tree/master/0472-concatenated-words) |
+| [0516-longest-palindromic-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1143-longest-common-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [3693-climbing-stairs-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/3693-climbing-stairs-ii) |
