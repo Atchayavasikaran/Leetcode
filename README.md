@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0467-unique-substrings-in-wraparound-string](https://github.com/Atchayavasikaran/Leetcode/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0468-validate-ip-address](https://github.com/Atchayavasikaran/Leetcode/tree/master/0468-validate-ip-address) |
 | [0472-concatenated-words](https://github.com/Atchayavasikaran/Leetcode/tree/master/0472-concatenated-words) |
+| [0474-ones-and-zeroes](https://github.com/Atchayavasikaran/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1143-longest-common-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/1143-longest-common-subsequence) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0467-unique-substrings-in-wraparound-string](https://github.com/Atchayavasikaran/Leetcode/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/Atchayavasikaran/Leetcode/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/Atchayavasikaran/Leetcode/tree/master/0473-matchsticks-to-square) |
+| [0474-ones-and-zeroes](https://github.com/Atchayavasikaran/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1143-longest-common-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/1143-longest-common-subsequence) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/Atchayavasikaran/Leetcode/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/Atchayavasikaran/Leetcode/tree/master/0473-matchsticks-to-square) |
+| [0474-ones-and-zeroes](https://github.com/Atchayavasikaran/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3524-find-x-value-of-array-i](https://github.com/Atchayavasikaran/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Atchayavasikaran/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -313,4 +316,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0473-matchsticks-to-square](https://github.com/Atchayavasikaran/Leetcode/tree/master/0473-matchsticks-to-square) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/Atchayavasikaran/Leetcode/tree/master/0474-ones-and-zeroes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/Atchayavasikaran/Leetcode/tree/master/0474-ones-and-zeroes) |
 <!---LeetCode Topics End-->
