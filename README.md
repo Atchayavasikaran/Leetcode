@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/Atchayavasikaran/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/Atchayavasikaran/Leetcode/tree/master/0475-heaters) |
 | [0477-total-hamming-distance](https://github.com/Atchayavasikaran/Leetcode/tree/master/0477-total-hamming-distance) |
+| [0480-sliding-window-median](https://github.com/Atchayavasikaran/Leetcode/tree/master/0480-sliding-window-median) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3524-find-x-value-of-array-i](https://github.com/Atchayavasikaran/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Atchayavasikaran/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0454-4sum-ii) |
 | [0457-circular-array-loop](https://github.com/Atchayavasikaran/Leetcode/tree/master/0457-circular-array-loop) |
 | [0460-lfu-cache](https://github.com/Atchayavasikaran/Leetcode/tree/master/0460-lfu-cache) |
+| [0480-sliding-window-median](https://github.com/Atchayavasikaran/Leetcode/tree/master/0480-sliding-window-median) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/Atchayavasikaran/Leetcode/tree/master/0218-the-skyline-problem) |
 | [0239-sliding-window-maximum](https://github.com/Atchayavasikaran/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0451-sort-characters-by-frequency](https://github.com/Atchayavasikaran/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0480-sliding-window-median](https://github.com/Atchayavasikaran/Leetcode/tree/master/0480-sliding-window-median) |
 ## Ordered Set
 |  |
 | ------- |
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Atchayavasikaran/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Atchayavasikaran/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0480-sliding-window-median](https://github.com/Atchayavasikaran/Leetcode/tree/master/0480-sliding-window-median) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -343,4 +347,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0478-generate-random-point-in-a-circle](https://github.com/Atchayavasikaran/Leetcode/tree/master/0478-generate-random-point-in-a-circle) |
+## Treap
+|  |
+| ------- |
+| [0480-sliding-window-median](https://github.com/Atchayavasikaran/Leetcode/tree/master/0480-sliding-window-median) |
 <!---LeetCode Topics End-->
