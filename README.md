@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/Atchayavasikaran/Leetcode/tree/master/0283-move-zeroes) |
 | [0443-string-compression](https://github.com/Atchayavasikaran/Leetcode/tree/master/0443-string-compression) |
 | [0457-circular-array-loop](https://github.com/Atchayavasikaran/Leetcode/tree/master/0457-circular-array-loop) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Atchayavasikaran/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Atchayavasikaran/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Atchayavasikaran/Leetcode/tree/master/0078-subsets) |
