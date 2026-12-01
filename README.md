@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1143-longest-common-subsequence](https://github.com/Atchayavasikaran/Leetcode/tree/master/1143-longest-common-subsequence) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Atchayavasikaran/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/Atchayavasikaran/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Atchayavasikaran/Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Atchayavasikaran/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0457-circular-array-loop](https://github.com/Atchayavasikaran/Leetcode/tree/master/0457-circular-array-loop) |
 | [0460-lfu-cache](https://github.com/Atchayavasikaran/Leetcode/tree/master/0460-lfu-cache) |
 | [0480-sliding-window-median](https://github.com/Atchayavasikaran/Leetcode/tree/master/0480-sliding-window-median) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Atchayavasikaran/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Atchayavasikaran/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Atchayavasikaran/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
