@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/Atchayavasikaran/Leetcode/tree/master/0475-heaters) |
 | [0477-total-hamming-distance](https://github.com/Atchayavasikaran/Leetcode/tree/master/0477-total-hamming-distance) |
 | [0480-sliding-window-median](https://github.com/Atchayavasikaran/Leetcode/tree/master/0480-sliding-window-median) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Atchayavasikaran/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3524-find-x-value-of-array-i](https://github.com/Atchayavasikaran/Leetcode/tree/master/3524-find-x-value-of-array-i) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0457-circular-array-loop](https://github.com/Atchayavasikaran/Leetcode/tree/master/0457-circular-array-loop) |
 | [0460-lfu-cache](https://github.com/Atchayavasikaran/Leetcode/tree/master/0460-lfu-cache) |
 | [0480-sliding-window-median](https://github.com/Atchayavasikaran/Leetcode/tree/master/0480-sliding-window-median) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Atchayavasikaran/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Bidirectional Search
 |  |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Atchayavasikaran/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Atchayavasikaran/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Floyd's Cycle Finding Algorithm
 |  |
