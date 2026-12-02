@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Atchayavasikaran/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Atchayavasikaran/Leetcode/tree/master/0046-permutations) |
+| [0066-plus-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Atchayavasikaran/Leetcode/tree/master/0078-subsets) |
 | [0140-word-break-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Atchayavasikaran/Leetcode/tree/master/0149-max-points-on-a-line) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0066-plus-one) |
 | [0149-max-points-on-a-line](https://github.com/Atchayavasikaran/Leetcode/tree/master/0149-max-points-on-a-line) |
 | [0224-basic-calculator](https://github.com/Atchayavasikaran/Leetcode/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0233-number-of-digit-one) |
