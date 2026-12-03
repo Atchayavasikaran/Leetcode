@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0478-generate-random-point-in-a-circle](https://github.com/Atchayavasikaran/Leetcode/tree/master/0478-generate-random-point-in-a-circle) |
 | [0479-largest-palindrome-product](https://github.com/Atchayavasikaran/Leetcode/tree/master/0479-largest-palindrome-product) |
 | [0483-smallest-good-base](https://github.com/Atchayavasikaran/Leetcode/tree/master/0483-smallest-good-base) |
+| [3270-find-the-key-of-the-numbers](https://github.com/Atchayavasikaran/Leetcode/tree/master/3270-find-the-key-of-the-numbers) |
 | [3524-find-x-value-of-array-i](https://github.com/Atchayavasikaran/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Atchayavasikaran/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3871-count-commas-in-range-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/3871-count-commas-in-range-ii) |
