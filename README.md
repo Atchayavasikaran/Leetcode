@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Atchayavasikaran/Leetcode/tree/master/0046-permutations) |
 | [0066-plus-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Atchayavasikaran/Leetcode/tree/master/0078-subsets) |
+| [0135-candy](https://github.com/Atchayavasikaran/Leetcode/tree/master/0135-candy) |
 | [0140-word-break-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Atchayavasikaran/Leetcode/tree/master/0149-max-points-on-a-line) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0135-candy](https://github.com/Atchayavasikaran/Leetcode/tree/master/0135-candy) |
 | [0435-non-overlapping-intervals](https://github.com/Atchayavasikaran/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0881-boats-to-save-people](https://github.com/Atchayavasikaran/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Atchayavasikaran/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
