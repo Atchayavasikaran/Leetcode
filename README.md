@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0457-circular-array-loop](https://github.com/Atchayavasikaran/Leetcode/tree/master/0457-circular-array-loop) |
 | [0466-count-the-repetitions](https://github.com/Atchayavasikaran/Leetcode/tree/master/0466-count-the-repetitions) |
 | [0475-heaters](https://github.com/Atchayavasikaran/Leetcode/tree/master/0475-heaters) |
+| [0881-boats-to-save-people](https://github.com/Atchayavasikaran/Leetcode/tree/master/0881-boats-to-save-people) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Atchayavasikaran/Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 ## String
 |  |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/Atchayavasikaran/Leetcode/tree/master/0475-heaters) |
 | [0477-total-hamming-distance](https://github.com/Atchayavasikaran/Leetcode/tree/master/0477-total-hamming-distance) |
 | [0480-sliding-window-median](https://github.com/Atchayavasikaran/Leetcode/tree/master/0480-sliding-window-median) |
+| [0881-boats-to-save-people](https://github.com/Atchayavasikaran/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Atchayavasikaran/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/Atchayavasikaran/Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0881-boats-to-save-people](https://github.com/Atchayavasikaran/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Atchayavasikaran/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 ## Linked List
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/Atchayavasikaran/Leetcode/tree/master/0472-concatenated-words) |
 | [0475-heaters](https://github.com/Atchayavasikaran/Leetcode/tree/master/0475-heaters) |
+| [0881-boats-to-save-people](https://github.com/Atchayavasikaran/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -389,4 +393,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Atchayavasikaran/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Atchayavasikaran/Leetcode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
