@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Atchayavasikaran/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Atchayavasikaran/Leetcode/tree/master/0039-combination-sum) |
+| [0041-first-missing-positive](https://github.com/Atchayavasikaran/Leetcode/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Atchayavasikaran/Leetcode/tree/master/0046-permutations) |
 | [0066-plus-one](https://github.com/Atchayavasikaran/Leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Atchayavasikaran/Leetcode/tree/master/0078-subsets) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Atchayavasikaran/Leetcode/tree/master/0041-first-missing-positive) |
 | [0127-word-ladder](https://github.com/Atchayavasikaran/Leetcode/tree/master/0127-word-ladder) |
 | [0140-word-break-ii](https://github.com/Atchayavasikaran/Leetcode/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Atchayavasikaran/Leetcode/tree/master/0149-max-points-on-a-line) |
